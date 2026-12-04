@@ -1,0 +1,53 @@
+<ds-alert
+  [content]="'submission.sections.thesisEmbargo.info'"
+  [type]="'info'">
+</ds-alert>
+
+<div class="mb-3 embargo-field">
+  <label class="form-label" for="thesis-embargo-period">
+    {{ 'submission.sections.thesisEmbargo.period' | translate }}
+  </label>
+  <select
+    id="thesis-embargo-period"
+    name="thesisEmbargoPeriod"
+    class="form-select"
+    [(ngModel)]="selectedPeriod"
+    (ngModelChange)="onPeriodChange($event)">
+    <option value="6">{{ 'submission.sections.thesisEmbargo.option.6' | translate }}</option>
+    <option value="12">{{ 'submission.sections.thesisEmbargo.option.12' | translate }}</option>
+    <option value="18">{{ 'submission.sections.thesisEmbargo.option.18' | translate }}</option>
+    <option value="custom">{{ 'submission.sections.thesisEmbargo.option.custom' | translate }}</option>
+  </select>
+  <div class="form-text">
+    {{ 'submission.sections.thesisEmbargo.hint' | translate }}
+  </div>
+</div>
+
+@if (selectedPeriod === 'custom') {
+  <div class="mb-3 embargo-field">
+    <label class="form-label" for="thesis-embargo-custom">
+      {{ 'submission.sections.thesisEmbargo.customLabel' | translate }}
+    </label>
+    <input
+      id="thesis-embargo-custom"
+      name="thesisEmbargoCustomDate"
+      type="date"
+      class="form-control"
+      [(ngModel)]="customDate"
+      [min]="minDate"
+      [max]="maxDate"
+      (change)="onCustomDateChange()">
+    @if (invalidDate) {
+      <div class="text-danger small mt-1">
+        {{ 'submission.sections.thesisEmbargo.invalidDate' | translate }}
+      </div>
+    }
+  </div>
+}
+
+@if (computedDate) {
+  <p class="mb-0">
+    <strong>{{ 'submission.sections.thesisEmbargo.publicFrom' | translate }}:</strong>
+    {{ computedDate | date:'longDate' }}
+  </p>
+}

@@ -1,0 +1,13 @@
+:host {
+  display: block;
+}
+
+// Keep the embargo selector and custom date picker from stretching across the
+// whole review panel. The hint text wraps within the same width.
+.embargo-field {
+  max-width: 22rem;
+}
+
+.form-text {
+  max-width: 48rem;
+}

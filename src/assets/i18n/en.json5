@@ -7888,11 +7888,11 @@
 
   "submission.sections.submit.progressbar.thesisUpload": "Upload thesis/dissertation",
 
-  "submission.sections.submit.progressbar.thesisUpload.info": "All theses and dissertations have a mandatory embargo period of 6 months. Your work will be made publicly available in BSpace 6 months after it has been approved by the library.<br><br>If you need an embargo longer than 6 months, complete the Embargo Request Form, get it approved by your supervisor, and upload it together with your thesis/dissertation. Requests made after submission will not be accepted.",
+  "submission.sections.submit.progressbar.thesisUpload.info": "All theses and dissertations have a mandatory embargo period of 6 months. Your work will be made publicly available in BSpace 6 months after it has been approved by the library.<br><br>If you need an embargo longer than 6 months, complete the <a href='https://library.buid.ac.ae/ld.php?content_id=86947736' target='_blank' rel='noopener'>Embargo Request Form</a>, get it approved by your supervisor, and upload it together with your thesis/dissertation. Requests made after submission will not be accepted.",
 
   "submission.sections.submit.progressbar.thesisAccessCondition": "Embargo period",
 
-  "submission.sections.thesisEmbargo.info": "The standard embargo is 6 months from the date the library approves the item. Select 1 year or 18 months only when the approved Embargo Request Form asks for a longer period.<br><br>The Embargo Request Form is for internal review only. Remove it from the item after reviewing it; otherwise it will be published with the thesis.",
+  "submission.sections.thesisEmbargo.info": "The standard embargo is 6 months from the date the library approves the item. Select 1 year or 18 months only when the approved <a href='https://library.buid.ac.ae/ld.php?content_id=86947736' target='_blank' rel='noopener'>Embargo Request Form</a> asks for a longer period.<br><br>The Embargo Request Form is for internal review only. Remove it from the item after reviewing it; otherwise it will be published with the thesis.",
 
   "submission.sections.thesisEmbargo.period": "Embargo period",
 
